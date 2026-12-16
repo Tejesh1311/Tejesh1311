@@ -1,8 +1,9 @@
+
+# Tejesh Naidu
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mono&weight=500&size=15&pause=1200&color=21AA10F8&width=435&lines=building+things+I+wish+existed.;terminal+first%2C+always.)](https://git.io/typing-svg)
+
 <div align="center">
   
-### Hello👋, I'm Tejesh Naidu
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1200&color=AAAAAA&center=true&vCenter=true&width=500&lines=building+things+I+wish+existed.;terminal+first%2C+always.)](https://git.io/typing-svg)
-
 
 
 Building **terminal tools**, **mobile apps**, and things that shouldn't exist. Writing occasionally on [Medium](https://medium.com/@amitwt).
@@ -107,3 +108,135 @@ Building **terminal tools**, **mobile apps**, and things that shouldn't exist. W
   <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> 
 </div>
 </div>
+# Affaan Mustafa
+
+<p align="center">
+  <img width="400" alt="Affaan Mustafa" src="https://github.com/user-attachments/assets/5ffc9ba5-6436-4fe9-8ba2-75f2cb02900a" />
+</p>
+
+<p align="center"><sub><em>
+I turned side questing into a modern prestige profession.<br />
+All it took was being cynical about everything except myself, then post-training my own policy to maximize expected return (serendipitous events (luck surface area)) by improving it until probability mass collapsed onto high-value action sequences, with mixed rollouts reserved for exploration.<br />
+That led me to attempt zero-employee companies as a way to build my way out of the permanent underclass, one day at a time.<br />
+If I had to give one piece of advice on carving your own path, and I mean truly your own, it’s this: protect your cogsec. The pendulum swings. The mind decays. They will tug at it, prompt-inject the latest psyop, and try to steer your internal model for you. Don’t let them.<br />
+Hold the line long enough and you win.
+</em></sub></p>
+
+**[affaanmustafa.com →](https://affaanmustafa.com)**
+
+---
+
+## Now
+
+compute markets<br>
+﹂**Compute Trading Lead @ Jump Trading**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂reporting directly to the CIO<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂leading the compute trading division<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂compute marketplace inbound: [amustafa@jumptrading.com](mailto:amustafa@jumptrading.com)<br>
+﹂**Founded [The Agentic Desk for Compute](https://itomarkets.com) (Itô, ALL17, acq.)**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂Fixed-rate GPU capacity, any cluster, any dates, with reserve options and hedges priced in
+
+open source<br>
+﹂**Creator of [ECC](https://github.com/affaan-m/ECC)**: built at 22. the fastest growing agentic engineering toolkit of all time<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂100k stars in 2 months. 301k+ now, #15 most starred repo on GitHub<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂used by engineers at Tesla, xAI, Amazon, ByteDance, Skydio, GoDaddy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂flown out to China to speak at ByteDance. technical talks at Skydio<br>
+&nbsp;&nbsp;&nbsp;&nbsp;﹂hosted GitHub App with private-repo support, paid tier from $19/mo · [ecc.tools](https://ecc.tools)
+
+**Consulting**: ECC enterprise rollout, agent-harness performance, security review. [ecc.tools/pricing](https://ecc.tools/pricing) · DM [@affaan](https://x.com/affaan)
+
+---
+
+## Open Source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/ECC"><b>ECC</b></a><br />
+      <sub>The Agent Harness resource · <a href="https://ecc.tools">ecc.tools</a></sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=agents%20%7C%20skills%20%7C%20mcps&labelColor=0ea5e9&color=111827" alt="focus agents skills mcps" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/ECC?style=flat-square&label=stars&color=f59e0b" alt="ECC stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/ECC?style=flat-square&label=forks&color=60a5fa" alt="ECC forks" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/agentshield"><b>agentshield</b></a><br />
+      <sub>AI agent security scanner · 1,609 tests · Cerebral Valley × Anthropic · <a href="https://github.com/marketplace/actions/agentshield-security-scan">GitHub Marketplace</a></sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=security%20%7C%20agent%20configs&labelColor=ef4444&color=111827" alt="focus security agent configs" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/agentshield?style=flat-square&label=stars&color=f59e0b" alt="agentshield stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/agentshield?style=flat-square&label=forks&color=60a5fa" alt="agentshield forks" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/JARVIS"><b>JARVIS</b></a><br />
+      <sub>Real-time OSINT via autonomous web scraping + Meta Ray-Ban glasses</sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=osint%20%7C%20agentic%20scraping&labelColor=22c55e&color=111827" alt="focus osint agentic scraping" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/JARVIS?style=flat-square&label=stars&color=f59e0b" alt="JARVIS stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/JARVIS?style=flat-square&label=forks&color=60a5fa" alt="JARVIS forks" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/claude-swarm"><b>claude-swarm</b></a><br />
+      <sub>Multi-agent orchestration for Claude Code · standalone tool</sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=multi-agent%20%7C%20orchestration&labelColor=a855f7&color=111827" alt="focus multi-agent orchestration" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/claude-swarm?style=flat-square&label=stars&color=f59e0b" alt="claude-swarm stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/claude-swarm?style=flat-square&label=forks&color=60a5fa" alt="claude-swarm forks" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/stoictradingAI"><b>stoictradingAI</b></a><br />
+      <sub>First autonomous trading agent on Solana · 70k peak live viewers</sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=autonomous%20trading%20%7C%20solana&labelColor=fb923c&color=111827" alt="focus autonomous trading solana" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/stoictradingAI?style=flat-square&label=stars&color=f59e0b" alt="stoictradingAI stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/stoictradingAI?style=flat-square&label=forks&color=60a5fa" alt="stoictradingAI forks" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/affaan-m/HyperMamba"><b>HyperMamba</b></a><br />
+      <sub>Hypernetworks + meta-learning for trading · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5137471">SSRN paper</a></sub><br />
+      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=research%20%7C%20meta-learning&labelColor=a855f7&color=111827" alt="focus research meta-learning" /><br />
+      <img src="https://img.shields.io/github/stars/affaan-m/HyperMamba?style=flat-square&label=stars&color=f59e0b" alt="HyperMamba stars" />
+      <img src="https://img.shields.io/github/forks/affaan-m/HyperMamba?style=flat-square&label=forks&color=60a5fa" alt="HyperMamba forks" />
+    </td>
+  </tr>
+</table>
+---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tejeshnaidukona&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=adbac7&dates=adbac7&currStreakNum=adbac7&sideNums=adbac7" alt="GitHub streak stats for affaan-m" height="165" />
+</p>
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**\
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-3776AB?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+**AI / Machine Learning**\
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
+
+**Backend, Frontend & Databases**\
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools & Platforms**\
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## 🚀 Featured Projects
